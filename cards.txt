@@ -1,0 +1,5 @@
+primitive data|integer, float, double, boolean and etc.
+this|object of the current class
+super|object of the parent class
+generics|class that can use any non primitive data
+object|instance of the class
